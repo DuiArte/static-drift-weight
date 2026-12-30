@@ -10,9 +10,9 @@ next run.
 
 | Public output | What it provides | As of | Version |
 |---|---|---|---|
-| [`docs/bt_static_drift_weights.html`](https://duiarte.github.io/ltcma/bt_static_drift_weights.html) | thesis facts, headline metrics, survival bar, attribution, walk-forward, cost shock, caveats | report dated 2026-05-30 | `blob:7ec72add2748` |
+| [`docs/bt_static_drift_weights.html`](https://duiarte.github.io/ltcma/bt_static_drift_weights.html) | thesis facts, headline metrics, survival bar, attribution, walk-forward, cost shock, caveats | report dated 2026-05-30 | `blob:89022baaaf10` |
 | [`data/backtests_strategies.json`](https://github.com/DuiArte/ltcma/blob/main/data/backtests_strategies.json) | catalog entry `static_drift_weights`: specification, verdict, 2008 test, gold check | catalog updated 2026-10-07 | `blob:f01a0079db5c` |
-| [`data/bt_replay/static_drift_weights.json`](https://github.com/DuiArte/ltcma/blob/main/data/bt_replay/static_drift_weights.json) | out-of-sample replay series | 2026-12-29 | `blob:844d40d7e644` |
+| [`data/bt_replay/static_drift_weights.json`](https://github.com/DuiArte/ltcma/blob/main/data/bt_replay/static_drift_weights.json) | out-of-sample replay series | 2026-12-30 | `blob:ba2e628a72a5` |
 
 *Version* is the file's git blob id in the site repository, so the exact input can be
 checked with `git cat-file -p <id>` in a clone of https://github.com/DuiArte/ltcma.
